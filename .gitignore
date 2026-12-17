@@ -1,0 +1,20 @@
+
+# Compiled Java files
+*.class
+
+# Maven build files
+target/
+
+# NetBeans private settings
+nbproject/private/
+
+# Log files
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+
+# Windows files
+Thumbs.db
+.DS_Store
